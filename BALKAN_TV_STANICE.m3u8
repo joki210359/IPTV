@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz"
 #EXTINF:-1 tvg-id="RTS.1.HD.rs" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/RTS_(Serbia)_blue_logo.png" group-title="┃RS┃ SRBIJA" tvg-name="┃RS┃ RTS 1 4K",┃RS┃ RTS 1 4K
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=787&extension=ts
 #EXTINF:-1 tvg-id="RTS.1.HD.rs" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/RTS_(Serbia)_blue_logo.png" group-title="┃RS┃ SRBIJA" tvg-name="┃RS┃ RTS 1 HD",┃RS┃ RTS 1 HD
