@@ -61,8 +61,6 @@ http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=768&exten
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=766&extension=ts
 #EXTINF:-1 tvg-id="RTV.2.(RS).rs" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/rtvvojvodina.png" group-title="┃RS┃ SRBIJA" tvg-name="┃RS┃ RTV VOJVODINA 2",┃RS┃ RTV VOJVODINA 2
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=765&extension=ts
-#EXTINF:-1 tvg-id="EuroNews.Serbia.(RS).rs" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/euronewsserbia.png" group-title="┃RS┃ SRBIJA" tvg-name="┃RS┃ EURONEWS SERBIA",┃RS┃ EURONEWS SERBIA
-http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559377&extension=ts
 #EXTINF:-1 tvg-id="Informer.TV.(RS).rs" tvg-logo="" group-title="┃RS┃ SRBIJA" tvg-name="┃RS┃ INFORMER TV HD",┃RS┃ INFORMER TV HD
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1351249&extension=ts
 #EXTINF:-1 tvg-id="Insajder.TV.(RS).rs" tvg-logo="" group-title="┃RS┃ SRBIJA" tvg-name="┃RS┃ INSAJDER TV HD",┃RS┃ INSAJDER TV HD
@@ -583,6 +581,28 @@ http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=558964&ex
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=558967&extension=ts
 #EXTINF:-1 tvg-id="┃HR┃ ARENA E SPORT 4K" tvg-logo="http://picon.tivi-ott.net:25461/picon/BOSNA/Arena_sport_logo.png" group-title="┃HR┃ ARENA SPORT" tvg-name="┃HR┃ ARENA E SPORT 4K",┃HR┃ ARENA E SPORT 4K
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=558969&extension=ts
+#EXTINF:-1 tvg-id="┃HR┃ SPORT KLUB HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃HR┃ SPORT KLUB" tvg-name="┃HR┃ SPORT KLUB HD",┃HR┃ SPORT KLUB HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1109&extension=ts
+#EXTINF:-1 tvg-id="┃HR┃ SPORT KLUB 1 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃HR┃ SPORT KLUB" tvg-name="┃HR┃ SPORT KLUB 1 HD",┃HR┃ SPORT KLUB 1 HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1108&extension=ts
+#EXTINF:-1 tvg-id="┃HR┃ SPORT KLUB 2 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃HR┃ SPORT KLUB" tvg-name="┃HR┃ SPORT KLUB 2 HD",┃HR┃ SPORT KLUB 2 HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1107&extension=ts
+#EXTINF:-1 tvg-id="┃HR┃ SPORT KLUB 3 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃HR┃ SPORT KLUB" tvg-name="┃HR┃ SPORT KLUB 3 HD",┃HR┃ SPORT KLUB 3 HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1106&extension=ts
+#EXTINF:-1 tvg-id="┃HR┃ SPORT KLUB 4 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃HR┃ SPORT KLUB" tvg-name="┃HR┃ SPORT KLUB 4 HD",┃HR┃ SPORT KLUB 4 HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1105&extension=ts
+#EXTINF:-1 tvg-id="┃HR┃ SPORT KLUB 5 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃HR┃ SPORT KLUB" tvg-name="┃HR┃ SPORT KLUB 5 HD",┃HR┃ SPORT KLUB 5 HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1104&extension=ts
+#EXTINF:-1 tvg-id="┃HR┃ SPORT KLUB 6 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃HR┃ SPORT KLUB" tvg-name="┃HR┃ SPORT KLUB 6 HD",┃HR┃ SPORT KLUB 6 HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1103&extension=ts
+#EXTINF:-1 tvg-id="┃HR┃ SPORT KLUB GOLF HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃HR┃ SPORT KLUB" tvg-name="┃HR┃ SPORT KLUB GOLF HD",┃HR┃ SPORT KLUB GOLF HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1102&extension=ts
+#EXTINF:-1 tvg-id="┃HR┃ SPORT KLUB FIGHT HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃HR┃ SPORT KLUB" tvg-name="┃HR┃ SPORT KLUB FIGHT HD",┃HR┃ SPORT KLUB FIGHT HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559136&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB ESPORT HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB ESPORT HD",┃RS┃ SPORT KLUB ESPORT HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559135&extension=ts
+#EXTINF:-1 tvg-id="┃HR┃ SPORTSKA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃HR┃ SPORT KLUB" tvg-name="┃HR┃ SPORTSKA",┃HR┃ SPORTSKA
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=558968&extension=ts
 #EXTINF:-1 tvg-id="☰☰☰☰ ARENA PREMIUM ☰☰☰☰" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX2/SERBIAFLAG.png" group-title="┃RS┃ ARENA SPORT" tvg-name="☰☰☰☰ ARENA PREMIUM ☰☰☰☰",☰☰☰☰ ARENA PREMIUM ☰☰☰☰
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559022&extension=ts
 #EXTINF:-1 tvg-id="┃RS┃ ARENA SPORT PREMIUM 4 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/ARENA-SPORT-PREMIUM-1.png" group-title="┃RS┃ ARENA SPORT" tvg-name="┃RS┃ ARENA SPORT PREMIUM 4 HD",┃RS┃ ARENA SPORT PREMIUM 4 HD
@@ -631,6 +651,36 @@ http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1083&exte
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1082&extension=ts
 #EXTINF:-1 tvg-id="┃RS┃ SPORTSKA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/sportskatv.png" group-title="┃RS┃ ARENA SPORT" tvg-name="┃RS┃ SPORTSKA TV",┃RS┃ SPORTSKA TV
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1081&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 4K" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 4K",┃RS┃ SPORT KLUB 4K
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1092&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB HD",┃RS┃ SPORT KLUB HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559028&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 1 4K" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 1 4K",┃RS┃ SPORT KLUB 1 4K
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1091&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 1 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 1 HD",┃RS┃ SPORT KLUB 1 HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559029&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 2 4K" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 2 4K",┃RS┃ SPORT KLUB 2 4K
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1090&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 2 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 2 HD",┃RS┃ SPORT KLUB 2 HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559030&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 3 4K" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 3 4K",┃RS┃ SPORT KLUB 3 4K
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1089&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 3 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 3 HD",┃RS┃ SPORT KLUB 3 HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559031&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 4 4K" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 4 4K",┃RS┃ SPORT KLUB 4 4K
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1088&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 4 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 4 HD",┃RS┃ SPORT KLUB 4 HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559032&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 5" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 5",┃RS┃ SPORT KLUB 5
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1087&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB 6" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB 6",┃RS┃ SPORT KLUB 6
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=1086&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB FIGHT 4K" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB FIGHT 4K",┃RS┃ SPORT KLUB FIGHT 4K
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559026&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB GOLF 4K" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB GOLF 4K",┃RS┃ SPORT KLUB GOLF 4K
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559025&extension=ts
+#EXTINF:-1 tvg-id="┃RS┃ SPORT KLUB ESPORTS" tvg-logo="http://picon.tivi-ott.net:25461/picon/SRBIJA/Sportklub_Logo.svg.png" group-title="┃RS┃ SPORT KLUB" tvg-name="┃RS┃ SPORT KLUB ESPORTS",┃RS┃ SPORT KLUB ESPORTS
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559027&extension=ts
 #EXTINF:-1 tvg-id="┃BA┃ ARENA SPORT PREMIUM 1 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/BOSNA/Arena_sport_logo.png" group-title="┃BA┃ ARENA SPORT" tvg-name="┃BA┃ ARENA SPORT PREMIUM 1 HD",┃BA┃ ARENA SPORT PREMIUM 1 HD
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559143&extension=ts
 #EXTINF:-1 tvg-id="┃BA┃ ARENA SPORT PREMIUM 2 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/BOSNA/Arena_sport_logo.png" group-title="┃BA┃ ARENA SPORT" tvg-name="┃BA┃ ARENA SPORT PREMIUM 2 HD",┃BA┃ ARENA SPORT PREMIUM 2 HD
@@ -649,3 +699,4 @@ http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559149&ex
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559150&extension=ts
 #EXTINF:-1 tvg-id="┃BA┃ ARENA SPORT 6 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/BOSNA/Arena_sport_logo.png" group-title="┃BA┃ ARENA SPORT" tvg-name="┃BA┃ ARENA SPORT 6 HD",┃BA┃ ARENA SPORT 6 HD
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559151&extension=ts
+
